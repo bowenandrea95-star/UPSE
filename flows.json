@@ -8,6 +8,14 @@
         "env": []
     },
     {
+        "id": "fa31f5195f0a85c5",
+        "type": "tab",
+        "label": "Flujo 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
         "id": "24704dcaef76f540",
         "type": "mqtt-broker",
         "name": "Broker",
@@ -419,6 +427,97 @@
         "className": "",
         "x": 850,
         "y": 380,
+        "wires": []
+    },
+    {
+        "id": "132bab9627350d37",
+        "type": "inject",
+        "z": "fa31f5195f0a85c5",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 190,
+        "y": 140,
+        "wires": [
+            [
+                "2adb4ede951472dc"
+            ]
+        ]
+    },
+    {
+        "id": "2adb4ede951472dc",
+        "type": "debug",
+        "z": "fa31f5195f0a85c5",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 400,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "60568e63ab4d8b6f",
+        "type": "inject",
+        "z": "fa31f5195f0a85c5",
+        "name": "HOLA MUNDO",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "HOLII",
+        "payloadType": "str",
+        "x": 290,
+        "y": 280,
+        "wires": [
+            [
+                "bbe3b912f399c270"
+            ]
+        ]
+    },
+    {
+        "id": "bbe3b912f399c270",
+        "type": "debug",
+        "z": "fa31f5195f0a85c5",
+        "name": "debug 2",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 460,
+        "y": 280,
         "wires": []
     }
 ]
