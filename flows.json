@@ -1,0 +1,424 @@
+[
+    {
+        "id": "519aebf7af0ee103",
+        "type": "tab",
+        "label": "API Post Client",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "24704dcaef76f540",
+        "type": "mqtt-broker",
+        "name": "Broker",
+        "broker": "broker.hivemq.com",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "ce46f8cc332265f6",
+        "type": "ui_tab",
+        "name": "Practica",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "a817fb61e5631774",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "ae860119e9e0f147",
+        "type": "ui_group",
+        "name": "Default",
+        "tab": "ce46f8cc332265f6",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "6badb67e03cd7869",
+        "type": "ui_group",
+        "name": "Sensor",
+        "tab": "20cf896e0ac21d7c",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "20cf896e0ac21d7c",
+        "type": "ui_tab",
+        "name": "Sensor",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "c5d24ad55c3438ee",
+        "type": "global-config",
+        "env": []
+    },
+    {
+        "id": "f4a5c605b1e3785f",
+        "type": "http in",
+        "z": "519aebf7af0ee103",
+        "name": "",
+        "url": "/sensor/data",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 270,
+        "y": 180,
+        "wires": [
+            [
+                "aa3e3484d1524246"
+            ]
+        ]
+    },
+    {
+        "id": "97cb3ff1ee76f060",
+        "type": "http response",
+        "z": "519aebf7af0ee103",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 650,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "aa3e3484d1524246",
+        "type": "function",
+        "z": "519aebf7af0ee103",
+        "name": "function 1",
+        "func": "let humedad = Math.floor(Math.random() * 101); // 0 - 100\nlet temperatura = (Math.random() * 40).toFixed(1); // 0.0 - 40.0\nlet electroconductividad = Math.floor(Math.random() * 2001); // 0 - 2000\n\nlet sensorData = {\n    humedad: humedad,\n    temperatura: parseFloat(temperatura),\n    electroconductividad: electroconductividad\n};\n\n// Guardar en contexto\nflow.set('sensorData', sensorData);\n\n// Responder con los datos generados\nmsg.payload = sensorData;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 180,
+        "wires": [
+            [
+                "97cb3ff1ee76f060"
+            ]
+        ]
+    },
+    {
+        "id": "0919db398ed95543",
+        "type": "inject",
+        "z": "519aebf7af0ee103",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 280,
+        "y": 320,
+        "wires": [
+            [
+                "57462285144c2683"
+            ]
+        ]
+    },
+    {
+        "id": "57462285144c2683",
+        "type": "function",
+        "z": "519aebf7af0ee103",
+        "name": "function 2",
+        "func": "var data = flow.get('sensorData') || {\n    humedad: 0,\n    temperatura: 0,\n    electroconductividad: 0\n};\nmsg.payload = data;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 500,
+        "y": 320,
+        "wires": [
+            [
+                "ffd62ed87bd4dc7b",
+                "d2d0e40c6fa3b49e",
+                "68df3373efaed1f1"
+            ]
+        ]
+    },
+    {
+        "id": "ffd62ed87bd4dc7b",
+        "type": "function",
+        "z": "519aebf7af0ee103",
+        "name": "function 3",
+        "func": "msg.payload = Number(msg.payload.humedad);\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 660,
+        "y": 260,
+        "wires": [
+            [
+                "9b4a9cf19a107102"
+            ]
+        ]
+    },
+    {
+        "id": "d2d0e40c6fa3b49e",
+        "type": "function",
+        "z": "519aebf7af0ee103",
+        "name": "function 4",
+        "func": "msg.payload = Number(msg.payload.temperatura);\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 660,
+        "y": 320,
+        "wires": [
+            [
+                "45bb5c6a6fec80a9"
+            ]
+        ]
+    },
+    {
+        "id": "68df3373efaed1f1",
+        "type": "function",
+        "z": "519aebf7af0ee103",
+        "name": "function 5",
+        "func": "msg.payload = Number(msg.payload.electroconductividad);\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 660,
+        "y": 380,
+        "wires": [
+            [
+                "7b43ad6bf081ab3b"
+            ]
+        ]
+    },
+    {
+        "id": "9b4a9cf19a107102",
+        "type": "ui_gauge",
+        "z": "519aebf7af0ee103",
+        "name": "",
+        "group": "ae860119e9e0f147",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "gauge",
+        "label": "units",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 10,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 850,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "45bb5c6a6fec80a9",
+        "type": "ui_gauge",
+        "z": "519aebf7af0ee103",
+        "name": "",
+        "group": "ae860119e9e0f147",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "gauge",
+        "label": "units",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 10,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 850,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "7b43ad6bf081ab3b",
+        "type": "ui_gauge",
+        "z": "519aebf7af0ee103",
+        "name": "",
+        "group": "ae860119e9e0f147",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "gauge",
+        "label": "units",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 10,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 850,
+        "y": 380,
+        "wires": []
+    }
+]
